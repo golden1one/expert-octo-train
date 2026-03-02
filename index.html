@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Add Colour To Your Life | Closed Loop Recycling Initiative</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background: #111;
+    color: #f4f4f4;
+    overflow: hidden;
+}
+
+.page {
+    position: absolute;
+    width: 100%;
+    height: 100vh;
+    padding: 60px;
+    top: 0;
+    left: 100%;
+    transition: 0.6s ease;
+    overflow-y: auto;
+}
+
+.page.active {
+    left: 0;
+}
+
+h1 {
+    font-size: 36px;
+    margin-bottom: 20px;
+    color: #3ddc84;
+}
+
+h2 {
+    margin-top: 30px;
+    margin-bottom: 10px;
+    color: #3ddc84;
+}
+
+p, li {
+    line-height: 1.6;
+    margin-bottom: 10px;
+}
+
+ul {
+    margin-left: 20px;
+    margin-bottom: 20px;
+}
+
+button {
+    padding: 12px 20px;
+    margin-top: 20px;
+    margin-right: 10px;
+    background: #3ddc84;
+    border: none;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+button:hover {
+    background: #2bbf6e;
+}
+</style>
+</head>
+
+<body>
+
+<!-- PAGE 1: HOME -->
+<div class="page active" id="home">
+    <h1>Add Colour To Your Life</h1>
+    <p>Integrated Closed-Loop Recycling & Resource Recovery Initiative</p>
+    <p>Founder: Chad Kennedy | Regina, Saskatchewan</p>
+
+    <p>
+    Designing a provincial-scale recycling reform system focused on
+    automation, safety, material recovery, and economic retention.
+    </p>
+
+    <button onclick="nextPage('vision')">Enter Vision</button>
+</div>
+
+<!-- PAGE 2: VISION -->
+<div class="page" id="vision">
+    <h1>Strategic Vision</h1>
+
+    <p>
+    Build a modular, scalable material recovery ecosystem that eliminates
+    waste inefficiency and retains resource value within Saskatchewan.
+    </p>
+
+    <ul>
+        <li>Standardized collection network</li>
+        <li>AI-assisted sorting infrastructure</li>
+        <li>E-waste urban mining division</li>
+        <li>Precious metal recovery systems</li>
+        <li>Closed-loop economic reinvestment model</li>
+    </ul>
+
+    <button onclick="nextPage('problem')">Identify the Problem</button>
+    <button onclick="prevPage('home')">Back</button>
+</div>
+
+<!-- PAGE 3: PROBLEM -->
+<div class="page" id="problem">
+    <h1>The Structural Problem</h1>
+
+    <h2>Revenue Leakage</h2>
+    <p>
+    Recyclables are exported for processing, losing downstream value and jobs.
+    </p>
+
+    <h2>Inefficient Sorting</h2>
+    <p>
+    Contaminated streams reduce resale value and increase landfill diversion.
+    </p>
+
+    <h2>E-Waste Underperformance</h2>
+    <p>
+    Gold, silver, copper, and rare metals remain under-recovered provincially.
+    </p>
+
+    <button onclick="nextPage('operations')">Operational Framework</button>
+    <button onclick="prevPage('vision')">Back</button>
+</div>
+
+<!-- PAGE 4: OPERATIONS -->
+<div class="page" id="operations">
+    <h1>Operational Framework</h1>
+
+    <h2>Phase 1 – Collection Reform</h2>
+    <ul>
+        <li>Incentivized citizen drop-off model</li>
+        <li>Material pre-sorting standards</li>
+        <li>Safety-based intake control</li>
+    </ul>
+
+    <h2>Phase 2 – Automated Processing</h2>
+    <ul>
+        <li>Optical sorting</li>
+        <li>Magnetic & eddy separation</li>
+        <li>Density and air classification</li>
+    </ul>
+
+    <h2>Phase 3 – E-Waste Division</h2>
+    <ul>
+        <li>Motherboard processing</li>
+        <li>Granulation systems</li>
+        <li>Metal concentration streams</li>
+    </ul>
+
+    <button onclick="nextPage('economics')">Economic Model</button>
+    <button onclick="prevPage('problem')">Back</button>
+</div>
+
+<!-- PAGE 5: ECONOMICS -->
+<div class="page" id="economics">
+    <h1>Economic Model</h1>
+
+    <ul>
+        <li>Municipal processing contracts</li>
+        <li>Precious metal concentrate sales</li>
+        <li>Aluminum & copper resale</li>
+        <li>Plastic pellet resale</li>
+        <li>Refurbishment division</li>
+    </ul>
+
+    <p>
+    Objective: Industrial resilience through localized recovery and reinvestment.
+    </p>
+
+    <button onclick="nextPage('timeline')">5-Year Timeline</button>
+    <button onclick="prevPage('operations')">Back</button>
+</div>
+
+<!-- PAGE 6: TIMELINE -->
+<div class="page" id="timeline">
+    <h1>5-Year Execution Plan</h1>
+
+    <h2>Year 1</h2>
+    <p>Legal structure, feasibility study, pilot model.</p>
+
+    <h2>Year 2</h2>
+    <p>Facility acquisition and primary equipment installation.</p>
+
+    <h2>Year 3</h2>
+    <p>E-waste expansion and concentrate contracts.</p>
+
+    <h2>Year 4</h2>
+    <p>Aluminum melting capacity and plastics refinement.</p>
+
+    <h2>Year 5</h2>
+    <p>Provincial replication model.</p>
+
+    <button onclick="nextPage('endgoal')">End Objective</button>
+    <button onclick="prevPage('economics')">Back</button>
+</div>
+
+<!-- PAGE 7: END GOAL -->
+<div class="page" id="endgoal">
+    <h1>End Objective</h1>
+
+    <p>
+    Establish Regina as a pilot model for a closed-loop provincial
+    material economy.
+    </p>
+
+    <p>
+    Waste becomes retained capital. Materials circulate locally.
+    Industrial capacity strengthens Saskatchewan.
+    </p>
+
+    <button onclick="prevPage('timeline')">Back</button>
+    <button onclick="nextPage('home')">Restart</button>
+</div>
+
+<script>
+function nextPage(id) {
+    document.querySelector(".page.active").classList.remove("active");
+    document.getElementById(id).classList.add("active");
+}
+
+function prevPage(id) {
+    document.querySelector(".page.active").classList.remove("active");
+    document.getElementById(id).classList.add("active");
+}
+</script>
+
+</body>
+</html>
